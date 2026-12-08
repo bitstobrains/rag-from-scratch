@@ -1,7 +1,7 @@
 # RAG From Scratch: 20 techniques, one free notebook each
 
 Companion code for the **Bits to Brains** RAG series on YouTube.
-Start with the overview: **[RAG Explained: 20 Techniques, From Basic to Agentic RAG](https://youtu.be/F90V4bCNmhA)**.
+Start with the overview: **[RAG Explained: 20 Techniques, From Basic to Agentic RAG](https://youtu.be/oEOn_r6ey5g)**.
 
 Every notebook runs top to bottom on **free Google Colab** with **free open models**: no API key, no sign-up.
 Every notebook ends with the same **scoreboard** (recall@5, answer match, answer F1, time) on the same questions,
